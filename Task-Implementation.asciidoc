@@ -1,0 +1,9 @@
+:sectnums:
+
+== Implemented Requirements and Additional Features
+
+- None
+
+== Resources
+
+- https://github.com/ceccopierangiolieugenio/pyTermTk[pyTermTk]
