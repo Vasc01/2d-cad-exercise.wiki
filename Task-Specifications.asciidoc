@@ -1,0 +1,54 @@
+:sectnums:
+== Development Environment and Gide Lines
+
+
+=== Programming Language
+
+Python 3.10
+
+=== Style Guide
+
+* PEP-08
+* Google Style Guide
+
+=== IDE
+
+PyCharm
+
+=== Version Control
+
+Git/GitHub
+
+== Deployment Strategy
+
+Python executable script
+
+== Functional Requirements
+The requirements are marked by the date they were received on.
+
+*Drawing Canvas:*
+
+- `09-10-2023` Each element on the grid is represented through a glyph (e.g. designating a material, etc.)
+- `09-10-2023` Each glyph has a glyph color and background color (e.g. wood is brown)
+- `09-10-2023` Support element groups
+- `09-10-2023` Support zooming in and out for detailed work.
+
+*Editing Capabilities:*
+
+- `09-10-2023` Allow users to select, move, resize, rotate, and delete drawing elements or groups
+- `09-10-2023` Provide alignment and distribution tools for precise placement.
+- `09-10-2023` Save and Load Projects:
+- `09-10-2023` Users can save their designs as projects and load them for further editing.
+- `09-10-2023` Use JSON to export and import the design project
+
+*Symbol Libraries:*
+
+- `09-10-2023` Include pre-defined glyph libraries for common elements (e.g. wood, etc.)
+
+*Help and Documentation:*
+
+- `09-10-2023` Provide a user-friendly interface with tooltips and contextual help.
+- `09-10-2023` Include comprehensive documentation for using advanced features
+
+== Non-Functional Requirements
+None
