@@ -1,1 +1,26 @@
+:sectnums:
+
 Welcome to the 2d-cad-exercise wiki!
+
+
+== Project Structure:
+
+[%hardbreaks]
+```
+ROOT
+  ├───assets
+  │   ├───empty
+  │   ├───empty
+  │   └───empty
+  │  
+  ├───empty
+  │   ├───empty
+  │   ├───empty
+  │   └───empty
+  │       
+  │
+  ├───empty
+  ├───empty
+  ├───empty
+  └───empty
+```
