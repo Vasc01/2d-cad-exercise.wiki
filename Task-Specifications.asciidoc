@@ -51,4 +51,5 @@ The requirements are marked by the date they were received on.
 - `09-10-2023` Include comprehensive documentation for using advanced features
 
 == Non-Functional Requirements
-None
+
+- `09-10-2023` Easily expandable
