@@ -2,7 +2,8 @@
 
 == Implemented Requirements and Additional Features
 
-- None
+- UTF-8 symbol pool
+- pyTermTk TUI
 
 == Resources
 
