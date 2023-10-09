@@ -19,6 +19,10 @@ PyCharm
 
 Git/GitHub
 
+=== Version Designation
+
+V<major>.<minor>.<build>.<revision>
+
 == Deployment Strategy
 
 Python executable script
