@@ -11,6 +11,11 @@ Python 3.10
 * PEP-08
 * Google Style Guide
 
+=== Dependencies
+
+* windows-curses 2.3.1
+
+
 === IDE
 
 PyCharm
