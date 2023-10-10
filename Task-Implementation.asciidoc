@@ -2,11 +2,15 @@
 
 == Implemented Requirements and Additional Features
 
-- UTF-8 symbol pool
-- pyTermTk TUI
+- ASCII characters
+- ncurses TUI
 
 == Resources
 
-- https://github.com/ceccopierangiolieugenio/pyTermTk[pyTermTk]
+Possible TUI libraries:
+
 - https://pyvideo.org/pycon-ca-2012/console-applications-with-urwid.html[Urwid]
-- https://invisible-island.net/ncurses/ncurses-intro.html#introduction[ncurses]
+
+- https://invisible-island.net/ncurses/ncurses-intro.html#introduction[ncurses] - This is the TUI selected for the project as it looks well documented and there are plenty of examples online. It supports the ASCII characters group.
+
+- https://github.com/ceccopierangiolieugenio/pyTermTk[pyTermTk] - this TUI has been rejected. _ERROR: No module named 'termios'_ occurs. The `termios` module is part of the standard Python installation but does not work on Windows without additional software to adapt it.
