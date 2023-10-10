@@ -8,3 +8,5 @@
 == Resources
 
 - https://github.com/ceccopierangiolieugenio/pyTermTk[pyTermTk]
+- https://pyvideo.org/pycon-ca-2012/console-applications-with-urwid.html[Urwid]
+- https://invisible-island.net/ncurses/ncurses-intro.html#introduction[ncurses]
