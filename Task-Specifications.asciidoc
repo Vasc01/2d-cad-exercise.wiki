@@ -58,3 +58,4 @@ The requirements are marked by the date they were received on.
 
 - `09-10-2023` Easily expandable
 - `09-10-2023` Option for the TUI to be exchangeable with GUI easily
+- `10-10-2023` should run on Windows
