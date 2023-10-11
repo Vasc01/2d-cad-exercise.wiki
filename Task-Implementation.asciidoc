@@ -14,3 +14,20 @@ Possible TUI libraries:
 - https://invisible-island.net/ncurses/ncurses-intro.html#introduction[ncurses] - This is the TUI selected for the project as it looks well documented and there are plenty of examples online. It supports the ASCII characters group.
 
 - https://github.com/ceccopierangiolieugenio/pyTermTk[pyTermTk] - this TUI has been rejected. _ERROR: No module named 'termios'_ occurs. The `termios` module is part of the standard Python installation but does not work on Windows without additional software to adapt it.
+
+== Development Steps and Notes
+=== `10-10-2023`
+* Three level architecture: frontend, backend, data management
+* Start of development with backend
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-10%20meeting.jpg[1]
+
+=== `11-10-2023`
+* Discussion on main classes and their methods
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-11%20meeting.jpg[1]
+
+First version of the project UML:
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-11%20meeting%20UML.png[1]
+
