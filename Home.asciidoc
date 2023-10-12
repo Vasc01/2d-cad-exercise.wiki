@@ -11,18 +11,10 @@ Welcome to the 2d-cad-exercise wiki!
 ```
 ROOT
   ├───assets
-  │   ├───empty
-  │   ├───empty
-  │   └───empty
   │  
-  ├───empty
-  │   ├───empty
-  │   ├───empty
-  │   └───empty
+  ├───backend
   │       
-  │
-  ├───empty
-  ├───empty
-  ├───empty
-  └───empty
+  ├───frontend
+  |
+  └───data
 ```
