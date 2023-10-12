@@ -35,3 +35,5 @@ image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-11%20m
 * Classes should be named with nouns not wit verbs "Modify"->"Editor"
 * Design pattern is to be optimized for the task.
 * Chosen design pattern is _Composite_
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-12%20meeting%20UML.png[1]
