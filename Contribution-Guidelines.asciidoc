@@ -5,7 +5,7 @@
 
 - Commit
 ** (#<id>) - Use as a reference to a concrete issue number (either GitHub or JIRA)
-** [#####] - No issue or ticket defined for this commit
+** [\\#####] - No issue or ticket defined for this commit
 
 ** `(#32) - Add global and local coordinates option`
 
