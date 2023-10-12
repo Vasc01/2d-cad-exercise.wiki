@@ -31,3 +31,7 @@ First version of the project UML:
 
 image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-11%20meeting%20UML.png[1]
 
+=== `12-10-2023`
+* Classes should be named with nouns not wit verbs "Modify"->"Editor"
+* Design pattern is to be optimized for the task.
+* Chosen design pattern is _Composite_
