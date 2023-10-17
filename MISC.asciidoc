@@ -1,0 +1,13 @@
+    """
+    from wikipedia.org
+    B
+    Barycentric coordinate system
+    Bipolar coordinates
+    E
+    Elliptic coordinate system
+    P
+    Parabolic coordinate system
+    Polar coordinate system
+    R
+    Rectangular coordinate system
+    """
