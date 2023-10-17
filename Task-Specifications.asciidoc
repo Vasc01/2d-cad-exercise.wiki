@@ -45,6 +45,7 @@ The requirements are marked by the date they were received on.
 *Editing Capabilities:*
 
 - `09-10-2023` Allow users to select, move, resize, rotate, and delete drawing elements or groups
+- `16-10-2023` Do the actions above in variety of coordinate systems
 - `09-10-2023` Provide alignment and distribution tools for precise placement.
 - `09-10-2023` Save and Load Projects:
 - `09-10-2023` Users can save their designs as projects and load them for further editing.
