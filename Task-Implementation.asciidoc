@@ -38,6 +38,12 @@ image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-11%20m
 
 image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-12%20meeting%20UML.png[1]
 
+=== `13-10-2023`
+* Editor class is replaced by Transformer class which implements the _Strategy_ design pattern and serves only the Leaf class
+
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-13%20meeting%20UML.png[1]
+
 === `17-10-2023`
 * Add option for different coordinate system calculation using an abstract Transformer class
 * Fragmentation is reduced by uniting transformation methods in classes instead of having separate classes for each calculation
