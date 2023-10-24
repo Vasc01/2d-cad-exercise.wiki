@@ -92,6 +92,10 @@ The requirements are marked by the date they were received on.
 
 - `24-11-2023` Enable users to customize the GUI, keyboard shortcuts, and tool palettes according to their preferences.
 
+*Deployment:*
+
+- `23-11-2023` Use gitHub actions to create .exe
+
 == Non-Functional Requirements
 
 - `09-10-2023` Easily expandable
