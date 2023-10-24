@@ -64,6 +64,34 @@ The requirements are marked by the date they were received on.
 - `09-10-2023` Provide a user-friendly interface with tooltips and contextual help.
 - `09-10-2023` Include comprehensive documentation for using advanced features
 
+*Advanced Requirements:*
+
+*Drawing Canvas:*
+
+*Extend to graphic output*
+
+- `24-11-2023` Add scaling (1:10, 1:100, etc.) and base units
+
+*Drawing Tools:*
+
+- `24-11-2023` Offer a variety of drawing tools, including lines, shapes (e.g., rectangles, circles, polygons), curves, text, and dimensioning tools.
+
+*File Formats:*
+
+- `24-11-2023` Allow users to import and export drawings in standard formats (e.g., DXF, DWG) for compatibility with other CAD software.
+
+*Measurement Units:*
+
+- `24-11-2023` Switch between measurement units
+
+*Drawing Constraints:*
+
+- `24-11-2023` Support dimension constraints for maintaining geometric relationships.
+
+*Customization:*
+
+- `24-11-2023` Enable users to customize the GUI, keyboard shortcuts, and tool palettes according to their preferences.
+
 == Non-Functional Requirements
 
 - `09-10-2023` Easily expandable
