@@ -55,6 +55,10 @@ The requirements are marked by the date they were received on.
 
 - `09-10-2023` Include pre-defined glyph libraries for common elements (e.g. wood, etc.)
 
+*Undo and Redo:*
+
+- `24-11-2023` Provide undo and redo functionality for reverting actions or making corrections.
+
 *Help and Documentation:*
 
 - `09-10-2023` Provide a user-friendly interface with tooltips and contextual help.
