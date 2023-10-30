@@ -32,4 +32,5 @@ image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-24%20f
 
 == Resources
 
-
+* curses implementation example[]
+* Command design pattern explanation, UMLs and example[]
