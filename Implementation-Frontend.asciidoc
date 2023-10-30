@@ -26,8 +26,9 @@ Note: Some functionalities of the executed program may not be supported in all t
 * Representation of the user interface
 * Structure of the frontend with command design pattern
 
-IMAGE
-IMAGE
+image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-24%20user%20interface.png[1]
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-24%20frontend%20UML.png[1]
 
 == Resources
 
