@@ -7,11 +7,11 @@
 
 == Instructions
 
-- Requirements
+=== Requirements
 
 If you use Windows operating system installation of the module windows-curses is required.
 
-- How to run
+=== How to run
 
 The curses user interface is started from the terminal you want to run it in. Use the following syntax:
 
