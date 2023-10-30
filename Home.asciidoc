@@ -14,7 +14,11 @@ ROOT
   │  
   ├───backend
   │       
+  ├───data
+  │       
   ├───frontend
+  │       
+  ├───test
   │
-  └───data
+  └───test
 ```
