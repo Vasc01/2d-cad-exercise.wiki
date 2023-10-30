@@ -51,3 +51,8 @@ image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-13%20m
 
 
 image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-17%20meeting%20UML.png[1]
+
+=== `30-10-2023`
+* Addition of backend functionality _undo/redo_
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-30%20backend%20UML.png[1]
