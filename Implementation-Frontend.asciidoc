@@ -32,5 +32,5 @@ image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-24%20f
 
 == Resources
 
-* curses implementation example[]
-* Command design pattern explanation, UMLs and example[]
+* curses implementation https://gist.github.com/claymcleod/b670285f334acd56ad1c[example]
+* Command design pattern explanation, UMLs and https://refactoring.guru/design-patterns/command#:~:text=The%20Command%20pattern%20suggests%20that,method%20that%20triggers%20this%20request[example]
