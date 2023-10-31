@@ -30,6 +30,13 @@ image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-24%20u
 
 image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-24%20frontend%20UML.png[1]
 
+=== `31-10-2023`
+* Visual representation of the user interface
+* The size of the program adapts to the size of the command prompt it is started in
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-31%20ui_representation.png[1]
+
+
 == Resources
 
 * curses implementation https://gist.github.com/claymcleod/b670285f334acd56ad1c[example]
