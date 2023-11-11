@@ -14,11 +14,9 @@ ROOT
   │  
   ├───backend
   │       
-  ├───data
-  │       
   ├───frontend
   │       
-  ├───test
+  ├───sandbox
   │
   └───test
 ```
