@@ -2,18 +2,20 @@
 
 == Implemented Requirements and Additional Features
 
-- ASCII characters
-- ncurses TUI
+- Cartesian Transformer - a calculator using homogeneous transformation rules in 2D space. Transformation matrices for the following operations are defined:
 
-== Resources
+* move
+* rotate
+* mirror
+* scale
 
-Possible TUI libraries:
+- Drawing Components - using the component design pattern two types of objects are defined:
 
-- https://pyvideo.org/pycon-ca-2012/console-applications-with-urwid.html[Urwid]
+* element - a single cell on the canvas that has its own symbol and coordinates
+* group - a collective of elements that are manipulated together as one body
 
-- https://invisible-island.net/ncurses/ncurses-intro.html#introduction[ncurses] - This is the TUI selected for the project as it looks well documented and there are plenty of examples online. It supports the ASCII characters group.
+- History - undo and redo options are implemented using the memento design pattern
 
-- https://github.com/ceccopierangiolieugenio/pyTermTk[pyTermTk] - this TUI has been rejected. _ERROR: No module named 'termios'_ occurs. The `termios` module is part of the standard Python installation but does not work on Windows without additional software to adapt it.
 
 == Development Steps and Notes
 === `10-10-2023`
