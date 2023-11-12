@@ -1,6 +1,6 @@
 :sectnums:
 
-image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/wiki_header.png[1]
+image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/wiki_header_2.png[1]
 
 Welcome to the 2d-cad-exercise wiki!
 
