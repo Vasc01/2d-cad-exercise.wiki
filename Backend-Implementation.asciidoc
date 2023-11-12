@@ -16,6 +16,7 @@
 
 - History - undo and redo options are implemented using the memento design pattern
 
+- Testing - the test folder in the root directory contains testing of the backend functionalities with visualizations in matplotlib.
 
 == Development Steps and Notes
 === `10-10-2023`
@@ -58,3 +59,9 @@ image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-17%20m
 * Addition of backend functionality _undo/redo_
 
 image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-30%20backend%20UML.png[1]
+
+== Resources
+
+- matplotlib visualization
+- numpy documentation
+- Homogeneous Coordinates
