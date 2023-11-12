@@ -38,6 +38,21 @@ image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-24%20f
 
 image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-31%20ui_representation.png[1]
 
+=== `10-11-2023`
+
+* The program runs out of the IDE in the command prompt now
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-11-12%20frontend.png[1]
+
+* Multiple bugs fixed. Among them:
+- only one selection of element from the palette to draw with is possible
+- can`t move the cursor out of the screen
+- won't crash if elements are moved out of canvas space
+- won't crash if group is partially out of canvas space
+- won't crash if group selection is partially out of canvas space
+- no degradation of position-data after rotation
+- center of the imported shape moves with it
+- insert shape command returns new shape instead of using the same over and over again
 
 == Resources
 
