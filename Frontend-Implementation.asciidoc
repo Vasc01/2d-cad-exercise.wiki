@@ -2,24 +2,26 @@
 
 == Implemented Requirements and Additional Features
 
-- ASCII characters
-- ncurses TUI
+General:
 
-== Instructions
+- Text User Interface created with the curses module
+- Use of multiple framed windows that will refresh separately
+- Use of ASCII characters library
 
-=== Requirements
+Specific:
 
-If you use Windows operating system installation of the module windows-curses is required.
-
-=== How to run
-
-The curses user interface is started from the terminal you want to run it in. Use the following syntax:
-
-`C:\path\to\your\file python file_name.py`
-
-Note: If the application places upon start pixels out of range - too small terminal window - this will result in an error.
-
-Note: Some functionalities of the executed program may not be supported in all terminals.
+- Select element from a palette with predefined elements
+- Place element on the canvas
+- Delete element
+- Insert shape - a predefined group of elements. The group is selectable and can be manipulated as a single unit
+- Clear the canvas from elements
+- Move command
+- Rotate command
+- Mirror command
+- Scale command
+- Keyboard command initiation, navigation, selection
+- Dynamic instructions in prompt window
+- Visual feedback by highlighting relevant features
 
 == Development Steps and Notes
 === `24-10-2023`
