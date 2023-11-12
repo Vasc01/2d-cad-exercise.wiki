@@ -62,6 +62,6 @@ image::https://github.com/Vasc01/2d-cad-exercise/blob/main/assets/2023-10-30%20b
 
 == Resources
 
-- matplotlib visualization
-- numpy documentation
-- Homogeneous Coordinates
+- [matplotlib visualization](https://matplotlib.org)
+- [numpy documentation](https://numpy.org/doc/stable/index.html)
+- [Homogeneous Coordinates](https://www.gpp7.org.in/wp-content/uploads/sites/22/2020/04/file_5e95c8a9e8859.pdf)
