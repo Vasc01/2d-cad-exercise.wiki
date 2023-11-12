@@ -1,13 +1,13 @@
 - File naming
 ** all letters in lower case separated by underscore
 
-** `tools_mirror.py`
+** tools_mirror.py
 
 - Commit
 ** (#<id>) - Use as a reference to a concrete issue number (either GitHub or JIRA)
 ** [\\#####] - No issue or ticket defined for this commit
 
-** `(#32) - Add global and local coordinates option`
+** (#32) - Add global and local coordinates option
 
 - Pull request
 ** see conventional commits https://www.conventionalcommits.org
