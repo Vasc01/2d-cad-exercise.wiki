@@ -6,4 +6,5 @@
 * Refactoring of the entire project is planned
 * MVP - Model View Presenter architectural pattern chosen
 
+image::https://github.com/Vasc01/2d-cad-exercise/blob/revision/assets/2023-11-16%20meeting.jpg[1]
 
