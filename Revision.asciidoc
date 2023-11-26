@@ -8,3 +8,13 @@
 
 image::https://github.com/Vasc01/2d-cad-exercise/blob/revision/assets/2023-11-16%20meeting.jpg[1]
 
+=== `23-11-2023`
+
+* MVP already functioning only with the command "Add"
+* Planned is implementation of the rest of the commands. Progress of the development is marked by the already refactored functions from the last version.
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/revision/assets/2023-11-23%20project%20UML.png[1]
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/revision/assets/2023-11-23%20progress.png[1]
+
+
