@@ -17,4 +17,8 @@ image::https://github.com/Vasc01/2d-cad-exercise/blob/revision/assets/2023-11-23
 
 image::https://github.com/Vasc01/2d-cad-exercise/blob/revision/assets/2023-11-23%20progress.png[1]
 
+=== `01-12-2023`
 
+All functionalities of the previous version are implemented in the revision.
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/revision/assets/2023-12-01.png[1]
