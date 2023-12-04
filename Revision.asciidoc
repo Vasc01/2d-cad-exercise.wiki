@@ -1,3 +1,12 @@
+== Summary
+
+Achievements of the revision:
+
+* MVP - Model View Presenter architecture with two way aggregation between Presenter and View
+* Subscriber design pattern (working in test scenario, not in use because redundant to existing communication)
+* New window creation with better readability of the code
+* Separation of concerns: 1. the user interface doesn't deal with Elements and Groups 2. the Application is independent from curses-module.
+
 == Revision Steps and Notes
 
 === `16-11-2023`
@@ -22,3 +31,9 @@ image::https://github.com/Vasc01/2d-cad-exercise/blob/revision/assets/2023-11-23
 All functionalities of the previous version are implemented in the revision.
 
 image::https://github.com/Vasc01/2d-cad-exercise/blob/revision/assets/2023-12-01.png[1]
+
+=== `03-12-2023`
+
+New way of window creation applied.
+
+image::https://github.com/Vasc01/2d-cad-exercise/blob/revision/assets/2023-12-03%20project%20UML.png[1]
